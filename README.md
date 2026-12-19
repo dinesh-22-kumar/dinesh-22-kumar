@@ -43,9 +43,9 @@
 
 | Project | Highlights | Tech Stack |
 | :--- | :--- | :--- |
-| **[Nexora Commerce Engine](https://github.com/dinesh-22-kumar?tab=repositories)** | Full-stack e-commerce platform with product catalog, dynamic cart state, checkout flow, role-based admin controls, and layered Controller–Service–Repository REST APIs. | `Java` `Spring Boot` `JPA` `MySQL` `JS` |
+| **[Nexora Commerce Engine](https://github.com/dinesh-22-kumar/Nexora-Commerce-Engine)** | Full-stack e-commerce platform with product catalog, dynamic cart state, checkout flow, role-based admin controls, and layered Controller–Service–Repository REST APIs. | `Java` `Spring Boot` `JPA` `MySQL` `JS` |
 | **[Task Manager](https://github.com/dinesh-22-kumar/Task-Manager)** | Full-stack CRUD web application connecting a modular React.js frontend to a Spring Boot REST API (`GET/POST/PUT/PATCH/DELETE`) and MySQL database, tested via Postman. | `React.js` `Spring Boot` `REST API` `MySQL` |
-| **[Sentinel v5.0](https://github.com/dinesh-22-kumar?tab=repositories)** | Autonomous browser & security audit tool using Playwright, security header checks (`SSL/TLS`, `CSP`, `HSTS`, cookies), and Gemini Vision AI with Groq failover + PDF/HTML/JSON reports. | `Python` `Playwright` `Gemini AI` `Groq` |
+| **[Sentinel v5.0](https://dineshkumar72.gumroad.com/l/sentinel-agent)** | Autonomous browser & security audit tool using Playwright, security header checks (`SSL/TLS`, `CSP`, `HSTS`, cookies), and Gemini Vision AI with Groq failover + PDF/HTML/JSON reports. | `Python` `Playwright` `Gemini AI` `Groq` |
 
 ---
 
